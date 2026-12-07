@@ -1,0 +1,27 @@
+# Logs
+*.log
+
+# Certificates and private keys
+*.key
+*.pem
+*.crt
+*.p12
+*.jks
+
+# Credentials
+*.properties
+!*.properties.example
+.env
+.env.*
+
+# Dependencies
+*.jar
+
+# Temporary files
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db

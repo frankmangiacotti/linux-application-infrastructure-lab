@@ -1,0 +1,31 @@
+================================
+INFRASTRUCTURE HEALTH CHECK
+================================
+Mon Dec  7 12:37:00 CET 2026
+
+SERVICE STATUS
+[OK] nginx is running
+[OK] apache2 is running
+[OK] tomcat10 is running
+[OK] mysql is running
+
+HTTP ENDPOINTS
+[OK] / - HTTP 200
+[OK] /app/ - HTTP 200
+[OK] /app/database.jsp - HTTP 200
+
+MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           1.8Gi       870Mi       872Mi       4.3Mi       174Mi       975Mi
+Swap:          1.0Gi       4.7Mi       1.0Gi
+
+DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd        251G  2.7G  236G   2% /
+
+SYSTEM UPTIME
+ 12:37:01 up  9:21,  2 users,  load average: 0.05, 0.09, 0.10
+
+================================
+Total errors: 0
+Infrastructure: HEALTHY
